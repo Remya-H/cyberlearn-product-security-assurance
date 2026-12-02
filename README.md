@@ -83,7 +83,7 @@ estimates and certification activities are fictional.
 No actual product certification, independent laboratory assessment
 or commercial security assurance engagement is claimed.
 
-This initiative is not affiliated with Arm, GlobalPlatform
+This initiative is not affiliated with GlobalPlatform
 or any certification authority.
 
 The toolkit is under active development and should not be treated
