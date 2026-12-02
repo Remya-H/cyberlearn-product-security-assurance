@@ -38,13 +38,13 @@ lifecycle of a fictional industrial IoT product.
 
 | Deliverable | Version | Status | Download |
 |---|---|---|---|
-| Project Charter | v1.0 | Reviewed – pending file upload | [Governance folder](03-project-governance/) |
+| Project Charter | v1.0 | Published | [PDF](03-project-governance/Project_Sentinel_Charter_v1.0.pdf) / [Word](03-project-governance/Project_Sentinel_Charter_v1.0.docx) |
 
 ## Development Roadmap
 
 - [x] Project setup and governance workspace
 - [x] Project Charter drafted and reviewed
-- [ ] Publish Project Charter Word and PDF files
+- [x] Publish Project Charter Word and PDF files
 - [ ] Product Overview and Assessment Scope
 - [ ] Certification Framework Comparison
 - [ ] Integrated Project Plan
